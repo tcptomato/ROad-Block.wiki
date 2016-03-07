@@ -1,1 +1,1 @@
-[test](abp:subscribe?location=https://raw.githubusercontent.com/tcptomato/ROad-Block/master/road-block-filters.txt&title=Romanian%20Ad%20(ROad)%20Block%20List‎)
+[test](abp:subscribe?location=https://raw.githubusercontent.com/tcptomato/ROad-Block/master/road-block-filters.txt&title=Romanian%20Ad%20Block%20List‎)
