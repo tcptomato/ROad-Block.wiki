@@ -1,1 +1,1 @@
- <https://github.com/tcptomato/ROad-Block>: [**subscribe**](https://raw.githubusercontent.com/tcptomato/ROad-Block/master/road-block-filters.txt?location=https://raw.githubusercontent.com/tcptomato/ROad-Block/master/road-block-filters.txt&title=ROad%20Block)
+ <https://github.com/tcptomato/ROad-Block>: [**subscribe**](https://raw.githubusercontent.com/tcptomato/ROad-Block/master/road-block-filters.txt?location=abp:subscribe?location=https://raw.githubusercontent.com/tcptomato/ROad-Block/master/road-block-filters.txt&title=ROad%20Romanian&title=ROad%20Block)
